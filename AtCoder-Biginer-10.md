@@ -1,4 +1,6 @@
-# 【atcoder】練習10問
+# 【AtCoder】練習10問
+
+https://atcoder.jp/contests/abs
 
 ### 問0:absとs
 
