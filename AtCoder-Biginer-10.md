@@ -2,6 +2,7 @@
 
 https://atcoder.jp/contests/abs
 
+
 ### 問0:abcとs
 
 ```
@@ -12,6 +13,7 @@ puts "#{a+b+c} #{s}"
 ```
 
 *gets.chomp.split.map(&:to_i)でスペースを空けて入力した際に複数の数値をとることができる。
+
 
 ### 問1:責は奇数か偶数
 ```
@@ -28,6 +30,7 @@ end
  
 
 *xx ? yy : zz .. .if xx then yy else zz end と同じ意味。
+
 
 
 ### 問2:3つの1or0
@@ -47,6 +50,7 @@ puts nums.sum
 *inject...たたみこみ演算を行う。
 
 
+
 ### 問3:Ｎ個の偶数何回割れるか
 ```
 num = gets.to_i
@@ -63,6 +67,7 @@ puts sum
 *all? ...すべての要素が真である場合に true を返す。偽である要素があれば、ただちに false を返す。ブロックを伴う場合は、各要素に対してブロックを評価し、すべての結果が真である場合に true を返す。ブロックが偽を返した時点で、ただちに false を返す。
 
 *succ...self(object) の「次の」文字列を返す
+
 
 
 ### 問4:硬貨の枚数とX円が何通りか
@@ -96,6 +101,7 @@ puts sum
 *複数の値を与えたいとき 例)5.times.map{ gets.to_i }  
 
 
+
 ### 問5:1以上n以下の整数の桁がa以上b以下であるものの総和
 ```
 n,a,b = gets.chomp.split.map(&:to_i)
@@ -127,6 +133,7 @@ while n > 0 do(0=0で終了)
 
 
 
+
 ### 問6:カードゲーム
 ```
 n = gets.to_i
@@ -148,6 +155,7 @@ puts (alice - bob)
 *delete...delete()で対象の値を消去できる。
 
 
+
 ### 問7:鏡餅
 ```
 n = gets.to_i
@@ -158,6 +166,7 @@ puts ns.uniq.length
 *uniq...配列から重複した要素を取り除き、新しい配列を返す。
 
 *length,size,count
+
 
 
 ### 問8:お年玉
@@ -179,6 +188,9 @@ print a,b,c
 *each文の繰り返し記法
 
 *初めに値を入れておいて、条件に応じて値を変えさせることを学んだ。
+
+
+
 
 ### 問9:白昼夜
 
