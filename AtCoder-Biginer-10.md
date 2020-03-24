@@ -199,7 +199,7 @@ print a,b,c
 ```
 s = gets.chomp
 ts = ["dream", "dreamer", "erase", "eraser"]
-until s.empty? do 
+until s.empty? do (ループ)
    reduced = false
    ts.map do |t|
       if s[-t.size, t.size] == t
@@ -215,6 +215,9 @@ until s.empty? do
 end
 puts "YES"
 ```
+
+*unlessはifの逆
+
 
 
 
