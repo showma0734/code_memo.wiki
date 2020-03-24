@@ -224,9 +224,9 @@ puts "YES"
 
 *s[-n,m]...後ろからn番目からm個取得
 
-問10:Traveling
+### 問10:Traveling
 ```
-#
+#これからやる
 #
 #
 ```
