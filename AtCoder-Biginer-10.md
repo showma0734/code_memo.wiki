@@ -199,24 +199,27 @@ print a,b,c
 ```
 s = gets.chomp
 ts = ["dream", "dreamer", "erase", "eraser"]
-until s.empty? do (ループ)
+until s.empty? do   #ループ
    reduced = false
    ts.map do |t|
       if s[-t.size, t.size] == t
-         s = s[0..-t.size - 1]
+         s = s[0..-t.size - 1]   #後ろから単語を取得、sは前の単語のみになる
          reduced = true
          break
       end
    end
    unless reduced
       puts "NO"
-      exit 0
+      exit 0   #終了
    end
 end
 puts "YES"
 ```
 
-*unlessはifの逆
+*unless <=> if
+*exit 0 ...強制的にプログラムを終了させる
+*s[0..-n]...sの0から後ろからn番目までを取得
+*s[-n,m]...後ろからn番目からm個取得
 
 
 
