@@ -2,7 +2,7 @@
 
 https://atcoder.jp/contests/abs
 
-### 問0:absとs
+### 問0:abcとs
 
 ```
 a = gets.to_i
