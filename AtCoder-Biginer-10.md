@@ -181,6 +181,9 @@ print a,b,c
 *初めに値を入れておいて、条件に応じて値を変えさせることを学んだ。
 
 ### 問9:白昼夜
+
+*分からなかったため、答えを参照
+
 ```
 s = gets.chomp
 ts = ["dream", "dreamer", "erase", "eraser"]
@@ -200,7 +203,7 @@ until s.empty? do
 end
 puts "YES"
 ```
-*分からなかったため、答えを参照
+
 
 
 
