@@ -180,5 +180,28 @@ print a,b,c
 
 *初めに値を入れておいて、条件に応じて値を変えさせることを学んだ。
 
+### 問9:白昼夜
+```
+s = gets.chomp
+ts = ["dream", "dreamer", "erase", "eraser"]
+until s.empty? do 
+   reduced = false
+   ts.map do |t|
+      if s[-t.size, t.size] == t
+         s = s[0..-t.size - 1]
+         reduced = true
+         break
+      end
+   end
+   unless reduced
+      puts "NO"
+      exit 0
+   end
+end
+puts "YES"
+```
+*分からなかったため、答えを参照
+
+
 
 
