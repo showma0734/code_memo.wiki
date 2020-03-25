@@ -263,6 +263,7 @@ number.times do
     traveling(t2,x2,y2)
 end
 puts "YES"
+```
 *abs...絶対値をとる
 
 
