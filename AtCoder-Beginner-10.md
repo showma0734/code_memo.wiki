@@ -237,7 +237,7 @@ daydream(s)
 ```
 *gsub...文字列でpatternにマッチする部分を全てを文字列replaceで置き換えた文字列を新しく生成し返す
 
-例）p "abcdef"gsub(/de/,"!!") => "abc!!f"
+例）p "abcdef".gsub(/de/,"!!") => "abc!!f"
 
 ### 問10:Traveling
 ```
