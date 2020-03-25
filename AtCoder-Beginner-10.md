@@ -224,6 +224,21 @@ puts "YES"
 
 *s[-n,m]...後ろからn番目からm個取得
 
+### *別の方法
+
+```
+def daydream(s)
+    s = s.gsub(/dream/,"").gsub(/dreamer/,"").gsub(/erase/,"").gsub(/eraser/,"")
+    puts s.length == 0 ? "YES" : "NO"
+end
+
+s = gets.chomp
+daydream(s)
+```
+*gsub...文字列でpatternにマッチする部分を全てを文字列replaceで置き換えた文字列を新しく生成し返す
+
+例）p "abcdef"gsub(/de/,"!!") => "abc!!f"
+
 ### 問10:Traveling
 ```
 #これからやるところ
