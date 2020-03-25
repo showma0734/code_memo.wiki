@@ -240,10 +240,28 @@ daydream(s)
 例）p "abcdef".gsub(/de/,"!!") => "abc!!f"
 
 ### 問10:Traveling
+***分からなかったため、答えを参照**
 ```
-#これからやるところ
-#
-#
+answer = "YES"
+def traveling(t2,x2,y2)
+    t1,x1,y1 = 0,0,0
+    d = (x2 - x1).abs + (y2 - y1).abs
+    if d <= t && (t - d).even?
+        t1 = t2
+        x1 = x2
+        y1 = y2
+    else
+        answer = "NO"
+        break
+    end
+end
+
+number = gets.to_i
+number.times do
+    t2,x2,y2 = gets.chomp.split(" ").map(&:to_i)
+    traveling(t2,x2,y2)
+end
+puts answer
 ```
 
 
