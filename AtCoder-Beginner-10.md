@@ -263,8 +263,7 @@ number.times do
 end
 puts answer
 ```
-
-
+*abs...絶対値をとる
 
 
 
