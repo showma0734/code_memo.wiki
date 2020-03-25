@@ -163,7 +163,7 @@ puts ns.uniq.length
 
 *uniq...配列から重複した要素を取り除き、新しい配列を返す。
 
-*length,size,count
+*length,size,count...要素を数える
 
 
 
