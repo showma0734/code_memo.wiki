@@ -20,7 +20,7 @@ puts "#{a+b+c} #{s}"
 a,b = gets.chomp.split.map(&:to_i)
 puts (a*b).even? ? 'Even' : 'Odd'
 =begin
-if (a*b).even? == true
+if (a*b).even?
     puts "Even"
 else
     puts "Odd"
