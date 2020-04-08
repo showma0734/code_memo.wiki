@@ -28,6 +28,12 @@ end
 ```
 * mapでyと重なる全ての組み合わせを出し、flattenで平らにし、nil以外の数字をselectで配列化し、shift(3)で前から3つずつ空の配列に入れ、全ての組み合わせを出力した。
 
+### 問9,問10コード書き直し、test追加
+
+https://github.com/showma0734/code_memo/blob/master/atcoder9.rb
+
+https://github.com/showma0734/code_memo/blob/master/atcoder10.rb
+
 # 4/7
 
 ### 問6: until empty?を使わない、ループ処理ではない書き方
