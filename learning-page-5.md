@@ -1,3 +1,33 @@
+# 4/8
+
+### 問8: eachを使わず違う処理 & 全ての組み合わせを出力
+```
+def otoshidama(n,y)
+  return nil unless valid?(n,y)
+  return "-1 -1 -1" if combination(n, y).flatten.all?{|num| num == nil}
+  nums = combination(n, y).flatten.select{|num| num != nil}
+  arr = Array.new
+  until nums.empty? 
+    three = nums.shift(3)
+    arr << three
+  end
+  arr 
+end
+
+def combination(n, y)
+  (0..n).map do |ay|
+    (0..n-ay).map do |by|
+      (0..n-ay-by).map do |cy|
+        if ay * 10000 + by * 5000 + cy * 1000 == y
+          a, b, c = ay , by, cy
+        end
+      end
+    end
+  end
+end
+```
+* mapでyと重なる全ての組み合わせを出し、flattenで平らにし、nil以外の数字をselectで配列化し、shift(3)で前から3つずつ空の配列に入れ、全ての組み合わせを出力した。
+
 # 4/7
 
 ### 問6: until empty?を使わない、ループ処理ではない書き方
@@ -5,8 +35,8 @@
 def cardgame(n,*cards)
   alice,bob = 0,0
   cards = cards.sort.reverse
-  alice = cards.select.with_index{|num, idx| idx % 2 == 0}.sum
-  bob = cards.select.with_index{|num, idx| idx % 2 == 1}.sum
+  alice = cards.select.with_index{|num, idx| idx.even? }.sum
+  bob = cards.select.with_index{|num, idx| idx.odd? }.sum
   p alice - bob
 end
 
