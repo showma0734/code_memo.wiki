@@ -2,10 +2,11 @@
 
 ### 問8: eachを使わず違う処理 & 全ての組み合わせを出力
 
-https://atcoder.jp/contests/abs/tasks/abc085_c
+問題: https://atcoder.jp/contests/abs/tasks/abc085_c
+
+コード: https://github.com/showma0734/code_memo/blob/master/atcoder8.rb
 ```
 def otoshidama(n,y)
-  return nil unless valid?(n,y)
   return "-1 -1 -1" if combination(n, y).flatten.all?{|num| num == nil}
   nums = combination(n, y).flatten.select{|num| num != nil}
   arr = Array.new
