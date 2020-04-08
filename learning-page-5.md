@@ -1,6 +1,8 @@
 # 4/8
 
 ### 問8: eachを使わず違う処理 & 全ての組み合わせを出力
+
+https://atcoder.jp/contests/abs/tasks/abc085_c
 ```
 def otoshidama(n,y)
   return nil unless valid?(n,y)
