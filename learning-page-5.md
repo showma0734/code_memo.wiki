@@ -28,6 +28,11 @@ def combination(n, y)
     end
   end
 end
+
+#add test
+puts otoshidama(9, 45000) == [[0, 9, 0], [1, 7, 0], [2, 5, 0], [3, 3, 0], [4, 0, 5], [4, 1, 0]]
+puts otoshidama(10, 10000) == [[0, 0, 10], [0, 1, 5], [0, 2, 0], [1, 0, 0]]
+#true
 ```
 * mapでyと重なる全ての組み合わせを出し、flattenで平らにし、nil以外の数字をselectで配列化し、shift(3)で前から3つずつ空の配列に入れ、全ての組み合わせを出力した。
 
