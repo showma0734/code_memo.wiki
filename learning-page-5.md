@@ -7,7 +7,7 @@
 コード: https://github.com/showma0734/code_memo/blob/master/atcoder8.rb
 ```
 def otoshidama(n,y)
-  return "-1 -1 -1" if combination(n, y).flatten.all?{|num| num == nil}
+  return [-1 -1 -1] if combination(n, y).flatten.all?{|num| num == nil}
   nums = combination(n, y).flatten.select{|num| num != nil}
   arr = Array.new
   until nums.empty? 
